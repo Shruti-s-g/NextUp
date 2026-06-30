@@ -1,0 +1,6 @@
+{
+  "name": "NextUp",
+  "description": "An intelligent, deadline-driven productivity assistant that prevents missed deadlines using Gemini to rank priorities, nudge action, and detect missed-deadline risks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
